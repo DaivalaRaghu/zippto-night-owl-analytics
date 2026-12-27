@@ -1,0 +1,18 @@
+{
+  "raw_rows": 340249,
+  "exact_duplicates": 1133,
+  "raw_utc_rows": 102224,
+  "raw_test_rows": 917,
+  "city_rows_corrected": 102359,
+  "duplicates_removed": 3702,
+  "after_deduplication": 336547,
+  "test_rows_removed": 900,
+  "after_test_removal": 335647,
+  "refund_rows_separated": 10005,
+  "cancelled_rows_removed": 8661,
+  "unmatched_refund_rows": 0,
+  "clean_delivered_orders": 316981,
+  "zero_order_store_nights": 0,
+  "total_store_nights": 896,
+  "fixed_cost_total": 2060800.0
+}

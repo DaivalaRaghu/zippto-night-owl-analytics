@@ -1,0 +1,5 @@
+Assigned: free=21098, control=20902
+Sample ratio p=0.338879; city balance p=0.492489
+Relative frequency lift=14.8550% (95% CI 10.0883% to 19.8281%)
+Late-minus-early treatment effect change (orders/user/week): -0.011921, 95% CI [-0.015926, -0.007916], p=5.46836e-09
+Tests are unadjusted; secondary endpoints exploratory. AOV is conditional on orders and not a pure customer-level causal estimand. Fixed costs are shared; variable margin is the incremental metric.

@@ -1,0 +1,2 @@
+# Zippto Night Owl — Phase 1
+Place the seven supplied CSV/JSON data files in data/raw/ (six CSVs and one JSON). Run python -m pip install -r requirements.txt, then python clean_data.py. The script outputs clean_orders.csv, store_nights.csv and audit.json in data/processed/. The fixed-cost ledger is separate to avoid dropping zero-order nights. Revenue follows the official cost sheet, without deducting refunds a second time. Raw input and generated data are excluded from this starter archive.
