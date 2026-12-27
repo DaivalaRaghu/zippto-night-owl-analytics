@@ -8,6 +8,9 @@ from dashboard_metrics import select,summary,grouped
 ROOT=Path(__file__).resolve().parent
 P=ROOT/'data/processed'; R=ROOT/'reports'
 st.set_page_config(page_title='Zippto | Night Owl',page_icon='🌙',layout='wide')
+from cloud_setup import prepare_data
+
+prepare_data()
 st.markdown('''<style>.stApp {background:#0b1220} [data-testid="stMetric"]{background:#152238;border:1px solid #26364d;padding:16px;border-radius:12px} h1,h2,h3{letter-spacing:-.03em}</style>''',unsafe_allow_html=True)
 @st.cache_data
 def load():
